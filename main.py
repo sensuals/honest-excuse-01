@@ -7,9 +7,9 @@ specific enough to be true. The same bytes on every run.
 import os
 
 ENTRY = (
-    "Sorry it's late: I printed it on Tuesday, marked eleven "
-    "corrections in red pen like a professional, and never typed "
-    "one of them back into the file."
+    "I sent the finished report to Daniel in Sales at 4:58. "
+    "He has read it, praised it, and forwarded it to his boss. "
+    "Only the address was late."
 )
 
 
